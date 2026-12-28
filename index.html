@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Your Field</title>
+<meta name="description" content="Your Name, PhD student in Your Field at Your University.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  /* Change the colors here */
+  :root { color-scheme: light; --bg:#ffffff; --text:#1a1a1a; --muted:#4f5661; --side:#14294b; --sidetext:#ffffff; --accent:#14294b; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --bg:#11151c; --text:#eceef2; --muted:#aab2bf; --side:#1b2f52; --sidetext:#ffffff; --accent:#a9c4ee; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font: 300 1.05rem/1.7 "Manrope", system-ui, sans-serif; display: grid; grid-template-columns: 19rem 1fr; }
+  h1, h2, h3, aside { font-family: "Manrope", system-ui, sans-serif; line-height: 1.25; font-weight: 300; }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  aside { background: var(--side); color: var(--sidetext); padding: 2.5rem 2rem; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+  aside a { color: inherit; }
+  aside img { width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 10rem 10rem 0 0; background: #ffffff22; }
+  h1 { font-size: 2rem; margin: 1.25rem 0 .5rem; }
+  nav { margin-top: 2rem; }
+  nav a { display: block; padding: .35rem 0; font-size: 1.2rem; text-decoration: none; }
+  nav a:hover { text-decoration: underline; }
+  main { max-width: 50rem; padding: 0 3.5rem; }
+  section { padding: 4rem 0 1rem; }
+  h2 { font-size: 2.4rem; color: var(--accent); margin-bottom: 1.5rem; }
+  .intro { font-size: 1.35rem; }
+  p { margin-top: .8rem; }
+  .muted { color: var(--muted); }
+  details { border-top: 2px solid var(--side); padding: 1rem 0 1.25rem; }
+  summary { cursor: pointer; }
+  summary h3 { display: inline; font-size: 1.3rem; }
+  .button { display: inline-block; margin-top: 1.25rem; padding: .6rem 1.4rem; background: var(--side); color: var(--sidetext); border-radius: 2rem; text-decoration: none; }
+  footer { padding: 3rem 0 2rem; font-size: .9rem; }
+  @media (max-width: 760px) {
+    body { display: block; }
+    aside { position: static; height: auto; }
+    aside img { max-width: 12rem; }
+    main { padding: 0 1.25rem; }
+  }
+  h1, h2, h3 { font-weight: 400; }
+  strong, b { font-weight: 500; }
+</style>
+</head>
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<aside>
+  <!-- Upload a portrait photo named photo.jpg next to this file -->
+  <img src="photo.jpg" alt="Portrait of Your Name">
+  <h1>Your Name</h1>
+  <p>PhD Student in Your Field<br>Your University</p>
+  <nav>
+    <a href="#home">About</a>
+    <a href="#research">Research</a>
+    <a href="#cv">CV</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</aside>
+
+<main>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="home">
+    <h2>About</h2>
+    <p class="intro">I study [questions] using [methods].</p>
+    <p>I am a doctoral student in [field] at [university], where I specialize in [areas].</p>
+    <p>Before my PhD, I completed [degree] at [university] and [degree] at [university].</p>
+  </section>
+
+  <!-- ===== RESEARCH ===== -->
+  <section id="research">
+    <h2>Research</h2>
+
+    <!-- To add a paper, copy everything from <details> to </details> -->
+    <details open>
+      <summary><h3>Title of your first paper</h3></summary>
+      <p class="muted">Working paper</p>
+      <p><strong>Your Name</strong> and Coauthor Name</p>
+      <p>Two or three sentences on the question, the data and method, and what you find.</p>
+      <!-- <p><a href="paper1.pdf">Read the paper (PDF)</a></p> -->
+    </details>
+
+    <details open>
+      <summary><h3>Title of your second project</h3></summary>
+      <p class="muted">Work in progress</p>
+      <p><strong>Your Name</strong></p>
+      <p>A short description of the project.</p>
+    </details>
+  </section>
+
+  <!-- ===== CV ===== -->
+  <section id="cv">
+    <h2>Curriculum vitae</h2>
+    <p>My CV covers my research, teaching, and academic background. Last updated [month year].</p>
+    <!-- Upload your CV as cv.pdf next to this file -->
+    <a class="button" href="cv.pdf">Download CV (PDF)</a>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:you@university.edu">you@university.edu</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/your-handle/">linkedin.com/in/your-handle</a></p>
+    <p>Office: Building and room, street address, city</p>
+  </section>
+
+  <footer class="muted">© 2026 Your Name, Your University</footer>
+</main>
+
+</body>
+</html>
